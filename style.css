@@ -1,0 +1,45 @@
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+.extra {
+	height: 80px;
+}
+.container {
+	display: flex;
+	justify-content: space-evenly;
+}
+.containerTwo {
+	display: flex;
+	justify-content: space-evenly;
+}
+.containerThree {
+	display: flex;
+	justify-content: space-evenly;
+}
+.summary {
+	align-items: flex-start;
+	width: 1000px;
+	overflow: auto;
+	font-size: 20px;
+}
+.titles {
+	align-items: flex-start;
+	width: 1000px;
+	overflow: auto;
+	font-size: 15px;
+}
+.display {
+	align-items: flex-start;
+	width: 1000px;
+	overflow: auto;
+}
+.header{
+	padding: 300px;
+	display: flex;
+	align-items: center;
+	background-image: url("https://thespartan.org/wp-content/uploads/2024/02/Netflix.jpg");
+	background-size: cover;
+	background-position: center center;
+}
